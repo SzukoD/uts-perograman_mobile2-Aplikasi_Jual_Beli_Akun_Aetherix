@@ -1,35 +1,114 @@
-# Aetherix - Marketplace Jual Beli Akun Game (Flutter + Supabase)
+# ✨ AETHERIX
 
-Fitur: registrasi/login (role Pembeli & Penjual), beranda + pencarian + filter, detail produk,
-wishlist, keranjang, checkout + metode pembayaran (simulasi), tracking pesanan realtime,
-chat realtime pembeli-penjual, notifikasi (in-app, realtime), dashboard penjual,
-CRUD produk (dengan upload gambar), edit profil, validasi form.
+\<p align="center">   \<b>Discover. Shop. Connect.\</b>\<br>   A Flutter-Based Gaming Marketplace Application \</p>
 
-## 1. Siapkan Supabase
-1. Buat project di https://supabase.com
-2. SQL Editor -> New query -> paste isi `supabase/schema.sql` -> Run.
-3. Authentication -> Providers -> Email -> **matikan "Confirm email"** (agar bisa langsung login saat testing).
-4. Project Settings -> API: salin **Project URL** dan **anon public key**.
+\<p align="center">   \<img src="[https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Dart-Language-0175C2?logo=dart&logoColor=white](https://img.shields.io/badge/Dart-Language-0175C2?logo=dart\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Supabase-Backend-3FCF8E?logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-Backend-3FCF8E?logo=supabase\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Provider-State%20Management-purple](https://img.shields.io/badge/Provider-State%20Management-purple)" />   \<img src="[https://img.shields.io/badge/Status-Development-orange](https://img.shields.io/badge/Status-Development-orange)" /> \</p>
 
-## 2. Siapkan project Flutter
+---
+
+## 🎮 About Aetherix
+
+**Aetherix** adalah aplikasi marketplace berbasis mobile yang dirancang untuk memenuhi kebutuhan para gamer dalam melakukan transaksi produk dan layanan digital gaming.
+
+Aplikasi ini dikembangkan menggunakan **Flutter dan Dart** dengan Supabase sebagai backend untuk mendukung pengelolaan data dan autentikasi pengguna.
+
+## 🚀 Main Features
+
+- 🔐 **Authentication** — Registrasi dan login pengguna.
+- 🛍️ **Product Marketplace** — Menampilkan dan menjelajahi produk gaming.
+- 🔎 **Product Search** — Mencari produk berdasarkan kebutuhan.
+- ❤️ **Wishlist** — Menyimpan produk favorit.
+- 🛒 **Shopping Cart** — Mengelola keranjang belanja.
+- 📦 **Order Management** — Mengelola transaksi dan pesanan.
+- 💬 **Chat** — Mendukung komunikasi pengguna.
+- ⭐ **Reviews** — Memberikan ulasan produk.
+- 🔔 **Notifications** — Menampilkan pemberitahuan aplikasi.
+- 👤 **User Roles** — Mendukung fitur berdasarkan peran pengguna.
+
+## 🛠️ Tech Stack
+
+| Technology         | Description                           |
+| ------------------ | ------------------------------------- |
+| Flutter            | Mobile application framework          |
+| Dart               | Main programming language             |
+| Supabase           | Backend, database, and authentication |
+| Provider           | State management                      |
+| GoRouter           | Application navigation                |
+| Visual Studio Code | Development environment               |
+
+## 📁 Project Structure
+
+```text
+lib/
+├── core/
+├── models/
+├── providers/
+├── screens/
+│   ├── admin/
+│   ├── auth/
+│   ├── buyer/
+│   ├── seller/
+│   └── shared/
+├── services/
+├── widgets/
+└── main.dart
+```
+
+## ⚙️ Installation & Setup
+
+### 1. Clone Repository
+
 ```bash
-flutter create aetherix        # buat folder platform (android/ios)
+git clone https://github.com/USERNAME/aetherix.git
+```
+
+### 2. Open Project
+
+```bash
 cd aetherix
 ```
-Lalu **timpa** dengan file dari zip ini: folder `lib/`, `pubspec.yaml`, `analysis_options.yaml`, `supabase/`.
-Hapus `test/widget_test.dart` bawaan.
 
-Buka `lib/core/config.dart`, isi `supabaseUrl` dan `supabaseAnonKey`.
+### 3. Install Dependencies
 
 ```bash
 flutter pub get
+```
+
+### 4. Configure Environment
+
+Sesuaikan konfigurasi Supabase dengan project milikmu. Gunakan URL dan publishable/anon key yang sesuai, serta jangan pernah mengunggah `service_role` key atau kredensial rahasia.
+
+### 5. Run Application
+
+```bash
 flutter run
 ```
-Android: pastikan `minSdkVersion` minimal 21 (default Flutter sudah cukup).
 
-## 3. Cara uji
-1. Daftar akun **Penjual** -> tab Produk -> Tambah produk (beberapa).
-2. Logout, daftar akun **Pembeli** -> beranda -> buka produk -> Chat / Keranjang / Beli Sekarang.
-3. Kembali ke akun penjual: notifikasi muncul, proses pesanan, balas chat.
+## 🎓 Academic Information
 
-Catatan: pembayaran bersifat simulasi (tidak memakai payment gateway).
+| Information   | Details              |
+| ------------- | -------------------- |
+| Project       | Aetherix             |
+| Group         | Kelompok 15          |
+| Course        | Pemrograman Mobile 2 |
+| Program       | Teknik Informatika   |
+| Academic Year | 2026/2027            |
+
+## 👥 Team Members
+
+**Kelompok 15**
+
+- Anggota 1 — Daffa Ahmad Al-Fajri
+- Anggota 2 — M Dafa Dwi Saputra
+- Anggota 3 — Rizky Maulana
+
+
+*Silakan sesuaikan daftar anggota dengan anggota kelompok yang sebenarnya.*
+
+## 📌 Project Status
+
+Aetherix dikembangkan sebagai bagian dari tugas Ujian Tengah Semester (UTS) mata kuliah Pemrograman Mobile 2.
+
+---
+
+\<p align="center">   Made with ❤️ using Flutter & Dart   \<br>   \<b>© 2026 Aetherix — Kelompok 15\</b> \</p>
