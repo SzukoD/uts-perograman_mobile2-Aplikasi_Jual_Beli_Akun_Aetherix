@@ -6,6 +6,25 @@
 
 ---
 
+## 🎓 Academic Information
+
+| Information   | Details              |
+| ------------- | -------------------- |
+| Project       | Aetherix             |
+| Group         | Kelompok 15          |
+| Course        | Pemrograman Mobile 2 |
+| Program       | Teknik Informatika   |
+| Academic Year | 2026/2027            |
+
+## 👥 Team Members
+
+**Kelompok 15**
+
+- Anggota 1 — Daffa Ahmad Al-Fajri
+- Anggota 2 — M Dafa Dwi Saputra
+- Anggota 3 — Rizky Maulana
+
+
 ## 🎮 About Aetherix
 
 **Aetherix** adalah aplikasi marketplace berbasis mobile yang dirancang untuk memenuhi kebutuhan para gamer dalam melakukan transaksi produk dan layanan digital gaming.
@@ -84,26 +103,9 @@ Sesuaikan konfigurasi Supabase dengan project milikmu. Gunakan URL dan publishab
 flutter run -d chrome --web-port 64773
 ```
 
-## 🎓 Academic Information
-
-| Information   | Details              |
-| ------------- | -------------------- |
-| Project       | Aetherix             |
-| Group         | Kelompok 15          |
-| Course        | Pemrograman Mobile 2 |
-| Program       | Teknik Informatika   |
-| Academic Year | 2026/2027            |
-
-## 👥 Team Members
-
-**Kelompok 15**
-
-- Anggota 1 — Daffa Ahmad Al-Fajri
-- Anggota 2 — M Dafa Dwi Saputra
-- Anggota 3 — Rizky Maulana
 
 
-*Silakan sesuaikan daftar anggota dengan anggota kelompok yang sebenarnya.*
+
 
 ## 📌 Project Status
 
@@ -111,4 +113,4 @@ Aetherix dikembangkan sebagai bagian dari tugas Ujian Tengah Semester (UTS) mata
 
 ---
 
-\<p align="center">   Made with ❤️ using Flutter & Dart   \<br>   \<b>© 2026 Aetherix — Kelompok 15\</b> \</p>
+
