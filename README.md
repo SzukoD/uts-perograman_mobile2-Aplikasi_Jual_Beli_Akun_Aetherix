@@ -81,7 +81,7 @@ Sesuaikan konfigurasi Supabase dengan project milikmu. Gunakan URL dan publishab
 ### 5. Run Application
 
 ```bash
-flutter run
+flutter run -d chrome --web-port 64773
 ```
 
 ## 🎓 Academic Information
